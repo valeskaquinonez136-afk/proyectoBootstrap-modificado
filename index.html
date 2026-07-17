@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>PROYECTO 1</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+        <body>
+        <h1 style="text-align: center;">BASURERO AUTOMATICO CON SENSOR DE PROXIMIDAD</h1>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Hogar</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Componentes</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Comprar</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Acerca de</a>
+        </li>
+    </ul>
+    </div>
+    </div>
+</nav>
+        <div style="margin-bottom: 35px;" id="carouselExampleDark" class="carousel carousel-dark slide">
+    <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+        <div class="carousel-inner" style="border-bottom: 1px solid black; border-top: 1px solid black;">
+    <div class="carousel-item active" data-bs-interval="10000">
+        <img style="height:590px; width: 750px;" src="imagen1 (2).png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Basurero automático con tapa inteligente</h5>
+            <p >Prototipo de un basurero automático con Arduino, sensor ultrasónico y servomotor que abre la tapa al detectar la proximidad de una persona.</p>
+        </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+        <img style="height:590px; width: 750px;" src="imagen2.png" class="d-block w-100" alt="..." >
+        <div class="carousel-caption d-none d-md-block">
+        <h5 >Sistema de apertura automática</h5>
+        <p >Maqueta de un basurero inteligente con componentes electrónicos integrados que permiten la apertura automática de la tapa sin contacto.</p>
+        </div>
+    </div>
+    <div class="carousel-item">
+        <img style="height:590px; width: 750px;" src="imagen3.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+            <h5 >Basurero inteligente con pantalla</h5>
+            <p >Prototipo de basurero automático con Arduino, sensor de proximidad y pantalla LCD para mostrar el estado de funcionamiento del sistema.</p>
+        </div>
+    </div>
+    </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true" ></span>
+    <span class="visually-hidden">Next</span>
+    </button>
+</div>
+<div class="contenedor-tarjetas">
+<div style="width:1140px; margin: auto;" class="row row-cols-1 row-cols-md-2 g-4">
+<div style="width: 370px; height: 300px;" class="col">
+    <div class="card">
+    <img style="width: 345px; height: 120px;" src="imagen3.png" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 style="text-align: center;" class="card-title">Funcionamiento</h5>
+        <p class="card-text" style="text-align: justify;">El funcionamiento del basurero comienza cuando el sensor detecta una mano u objeto cercano. Luego, Arduino procesa la señal y activa un servomotor que abre la tapa. Después de unos segundos, el motor vuelve a cerrarla automáticamente.</p>
+    </div>
+    </div>
+</div>
+<div style="width: 370px; height: 300px;" class="col">
+    <div class="card">
+    <img style="width: 345px; height: 120px;" src="imagen2.png" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 style="text-align: center;" class="card-title">Aplicación e Importancia del Sistema</h5>
+        <p class="card-text" style="text-align: justify;">Este tipo de basurero puede utilizarse en hogares, escuelas, hospitales, oficinas, centros comerciales y otros lugares donde sea importante mantener altos niveles de limpieza e higiene. </p>
+    </div>
+    </div>
+</div>
+<div style="width: 370px; height: 300px;"  class="col">
+    <div class="card">
+    <img style="width: 345px; height: 120px;" src="imagen1 (2).png" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 class="card-title" style="text-align: center;">Beneficios del basurero automático</h5>
+        <p class="card-text" style="text-align: justify;"> Entre sus principales beneficios están la mejora de la higiene, la comodidad de uso, la reducción del contacto con superficies contaminadas y el incentivo al uso de tecnologías que contribuyen al bienestar de las personas.</p>
+    </div>
+    </div>
+</div>
+</div>
+</div>
+    <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+            <img
+            src="imagen2.png"
+            class="d-block mx-lg-auto img-fluid"
+            alt="Bootstrap Themes"
+            width="700"
+            height="500"
+            loading="lazy"
+            />
+        </div>
+        <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+            Objetivo del proyecto
+            </h1>
+            <p class="lead">
+            El objetivo del proyecto es diseñar y construir un basurero automático utilizando Arduino y un sensor de proximidad para demostrar cómo la tecnología puede facilitar las actividades diarias, mejorar la higiene y promover el uso responsable de la automatización.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                Saber mas
+            </button>
+            <button
+                type="button"
+                class="btn btn-outline-secondary btn-lg px-4">
+                Comprar
+            </button>
+            </div>
+        </div>
+        </div>
+    </div>
+        <div class="container col-xl-10 col-xxl-8 px-4 py-5">
+        <div class="row align-items-center g-lg-5 py-5">
+        <div class="col-lg-7 text-center text-lg-start">
+            <h1 class="display-4 fw-bold lh-1 text-body-emphasis mb-3">
+            Formulario de apoyo
+            </h1>
+            <p class="col-lg-10 fs-4">
+            Tu participación es muy importante para nuestro proyecto de Basurero Automático con Sensor de Proximidad. Al responder este formulario, nos ayudarás a conocer las necesidades y opiniones de las personas para mejorar el diseño y funcionamiento de nuestro prototipo
+            </p>
+        </div>
+        <div class="col-md-10 mx-auto col-lg-5">
+            <form class="p-4 p-md-5 border rounded-3 bg-body-tertiary">
+            <div class="form-floating mb-3">
+                <input
+                type="email"
+                class="form-control"
+                id="floatingInput"
+                placeholder="name@example.com"/>
+                <label for="floatingInput">Email </label>
+            </div>
+            <div class="form-floating mb-3">
+                <input
+                type="password"
+                class="form-control"
+                id="floatingPassword"
+                placeholder="Password"
+                />
+                <label for="floatingPassword">Cintraseña</label>
+            </div>
+            <div class="checkbox mb-3">
+                <label>
+                <input type="checkbox" value="remember-me" /> Remember me
+                </label>
+            </div>
+            <button class="w-100 btn btn-lg btn-primary" type="submit">
+                Enviar
+            </button>
+            <hr class="my-4" />
+            <small class="text-body-secondary"
+                >Gracias por su apoyo.</small>
+            </form>
+        </div>
+        </div>
+    </div>
+
+    <footer class="py-5">
+        <div class="row">
+        <div class="col-6 col-md-2 mb-3">
+            <h5>Informacion</h5>
+            <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">HOgar</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Caracteristicas</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Contacto</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Comprar</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Acerca de</a>
+            </li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <h5>Info</h5>
+            <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Telefono</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary"
+                >Promociones</a
+                >
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Contacto2</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">politica de privacidad</a>
+            </li>
+            <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text-body-secondary">Acerca de</a>
+            </li>
+            </ul>
+        </div>
+        <div class="col-md-5 offset-md-1 mb-3">
+            <form>
+            <h5>Suscribete a nuestro voletin informativo</h5>
+            <p>Resumen de novedades del proyecto</p>
+            <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                <label for="newsletter1" class="visually-hidden"
+                >Email de Usuario</label>
+                <input
+                id="newsletter1"
+                type="email"
+                class="form-control"
+                placeholder="Email address"
+                />
+                <button class="btn btn-primary" type="button">Suscribete</button>
+            </div>
+            </form>
+        </div>
+        </div>
+        <div
+        class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+        <p>&copy; 2026-2027 Compañia, Basurero automatico.</p>
+        <ul class="list-unstyled d-flex">
+            <li class="ms-3">
+            <a class="link-body-emphasis" href="#" aria-label="Instagram"
+                ><svg class="bi" width="24" height="24">
+                <use xlink:href="#instagram"></use></svg></a>
+            </li>
+            <li class="ms-3">
+            <a class="link-body-emphasis" href="#" aria-label="Facebook"
+                ><svg class="bi" width="24" height="24" aria-hidden="true">
+                <use xlink:href="#facebook"></use></svg></a>
+            </li>
+        </ul>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        </body>
+</html>
